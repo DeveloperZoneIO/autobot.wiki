@@ -1,12 +1,14 @@
 Welcome to the autobot wiki!
 
-### run.inputs
+# Commands
+## run
+### inputs
 
 A input definition *must* have the following fields:
 - `key`: The key the input value will be associated with
 - `prompt: The message which will prompt the user to enter a value.
 
-### run.outputs
+### outputs
 
 A output definition *must* have the following fields:
 - `path`: The path where autobot should write the `content` in.
